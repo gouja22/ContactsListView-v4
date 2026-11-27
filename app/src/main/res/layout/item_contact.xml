@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
     item_contact.xml
-    Mise en page d'une ligne dans la ListView des contacts.
-    Affiche : photo (ronde), nom + prénom, numéro de téléphone.
+    Mise en page d'une ligne dans la RecyclerView des contacts.
+    Affiche : photo, nom + prénom, numéro de téléphone, bouton Appeler optionnel et chevron.
 -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="72dp"
+    android:layout_height="wrap_content"
+    android:minHeight="72dp"
     android:gravity="center_vertical"
     android:orientation="horizontal"
     android:padding="8dp">
@@ -45,6 +46,19 @@
             android:textColor="@android:color/darker_gray" />
 
     </LinearLayout>
+
+    <!-- Bouton d'appel direct (affiché selon la préférence appel_depuis_liste) -->
+    <ImageButton
+        android:id="@+id/btnAppelerListe"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="4dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/desc_appeler_contact"
+        android:padding="12dp"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_call"
+        android:visibility="gone" />
 
     <!-- Flèche indicatrice (chevron) -->
     <ImageView

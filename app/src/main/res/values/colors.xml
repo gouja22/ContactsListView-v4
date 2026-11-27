@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette verte du thème de l'application -->
+    <color name="green_primary">#2E7D32</color>
+    <color name="green_primary_dark">#1B5E20</color>
+    <color name="green_secondary">#43A047</color>
+    <color name="green_secondary_dark">#2E7D32</color>
+    <color name="green_surface">#F5FBF5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="danger_red">#C62828</color>
+</resources>

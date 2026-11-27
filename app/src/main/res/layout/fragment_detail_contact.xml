@@ -163,5 +163,16 @@
                 android:text="@string/btn_annuler" />
         </LinearLayout>
 
+        <!-- ===== SUPPRESSION (mode modification uniquement) ===== -->
+        <Button
+            android:id="@+id/btnSupprimer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/danger_red"
+            android:text="@string/btn_supprimer"
+            android:textColor="@android:color/white"
+            android:visibility="gone" />
+
     </LinearLayout>
 </ScrollView>

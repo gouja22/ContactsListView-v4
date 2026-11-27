@@ -1,6 +1,7 @@
 <resources>
     <string name="app_name">Contacts</string>
     <string name="titre_detail">Détail du contact</string>
+    <string name="titre_nouveau_contact">Nouveau contact</string>
     <string name="titre_carte">Position du contact</string>
 
     <!-- Liste / recherche -->
@@ -25,12 +26,20 @@
     <string name="btn_voir_carte">🗺 Voir sur la carte</string>
     <string name="btn_enregistrer">Enregistrer</string>
     <string name="btn_annuler">Annuler</string>
+    <string name="btn_supprimer">Supprimer</string>
     <string name="btn_retour">Retour au détail</string>
 
     <string name="desc_photo_contact">Photo du contact</string>
+    <string name="desc_appeler_contact">Appeler le contact</string>
+    <string name="desc_ajouter_contact">Ajouter un contact</string>
 
-    <!-- Succès -->
+    <!-- Succès / suppression -->
     <string name="msg_contact_mis_a_jour">Contact mis à jour : %1$s</string>
+    <string name="msg_contact_cree">Contact ajouté : %1$s</string>
+    <string name="msg_contact_supprime">Contact supprimé</string>
+    <string name="titre_confirm_suppression">Supprimer le contact</string>
+    <string name="msg_confirm_suppression">Voulez-vous vraiment supprimer %1$s ?</string>
+    <string name="msg_erreur_image">Impossible d\'enregistrer l\'image sélectionnée</string>
 
     <!-- Validation -->
     <string name="msg_champ_obligatoire">Ce champ est obligatoire</string>
@@ -58,4 +67,14 @@
     <!-- Intents implicites -->
     <string name="msg_aucune_app_telephone">Aucune application téléphone trouvée</string>
     <string name="msg_aucune_app_email">Aucune application e-mail trouvée</string>
+
+    <!-- Préférences (V4) -->
+    <string name="titre_parametres">Paramètres</string>
+    <string name="pref_cat_affichage">Affichage</string>
+    <string name="pref_taille_police_titre">Taille de police</string>
+    <string name="pref_couleur_preferee_titre">Couleur préférée</string>
+    <string name="pref_cat_liste_contacts">Liste des contacts</string>
+    <string name="pref_appel_depuis_liste_titre">Appel direct depuis la liste</string>
+    <string name="pref_appel_depuis_liste_on">Afficher le bouton d\'appel sur chaque ligne</string>
+    <string name="pref_appel_depuis_liste_off">Appel uniquement depuis le détail du contact</string>
 </resources>

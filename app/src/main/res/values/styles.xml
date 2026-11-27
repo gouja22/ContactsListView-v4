@@ -1,9 +1,26 @@
 <resources>
+    <!-- Thème principal vert (MaterialComponents requis pour FloatingActionButton) -->
+    <style name="Theme.Contacts" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorPrimaryVariant">@color/green_primary_dark</item>
+        <item name="colorPrimaryDark">@color/green_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/green_secondary</item>
+        <item name="colorSecondaryVariant">@color/green_secondary_dark</item>
+        <item name="colorAccent">@color/green_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="android:statusBarColor">@color/green_primary_dark</item>
+        <item name="android:windowBackground">@color/green_surface</item>
+    </style>
+
     <!-- Style des libellés au-dessus des champs -->
     <style name="LabelChamp">
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_marginTop">8dp</item>
         <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/green_primary_dark</item>
     </style>
 </resources>
